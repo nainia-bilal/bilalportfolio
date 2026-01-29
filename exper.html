@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="nav.experience">Experience - Bilal Nainia Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+            <li><a href="exper.html" class="active" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="project.html" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Experience Section -->
+    <section class="experience-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="experience.title">Professional Experience</h2>
+
+            <div class="experience-grid">
+                <!-- Experience Card 1 -->
+                <div class="experience-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="card-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="experience.exp1.date">Jan 2025 - Mar 2025</span>
+                        </div>
+                    </div>
+                    <h3 class="card-title" data-i18n="experience.exp1.title">Frontend Developer Intern</h3>
+                    <p class="card-company" data-i18n="experience.exp1.company">Tech Solutions Co.</p>
+                    <div class="card-divider"></div>
+                    <ul class="card-description">
+                        <li data-i18n="experience.exp1.desc1">Developed responsive web interfaces using HTML, CSS, and
+                            JavaScript</li>
+                        <li data-i18n="experience.exp1.desc2">Collaborated with design team to implement UI/UX
+                            improvements</li>
+                        <li data-i18n="experience.exp1.desc3">Optimized website performance and ensured cross-browser
+                            compatibility</li>
+                    </ul>
+                </div>
+
+                <!-- Experience Card 2 -->
+                <div class="experience-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="card-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="experience.exp2.date">Jun 2024 - Aug 2024</span>
+                        </div>
+                    </div>
+                    <h3 class="card-title" data-i18n="experience.exp2.title">Web Development Trainee</h3>
+                    <p class="card-company" data-i18n="experience.exp2.company">Digital Innovation Hub</p>
+                    <div class="card-divider"></div>
+                    <ul class="card-description">
+                        <li data-i18n="experience.exp2.desc1">Participated in full-stack development projects using
+                            modern frameworks</li>
+                        <li data-i18n="experience.exp2.desc2">Implemented RESTful APIs and integrated third-party
+                            services</li>
+                        <li data-i18n="experience.exp2.desc3">Gained hands-on experience with version control and agile
+                            methodologies</li>
+                    </ul>
+                </div>
+
+                <!-- Experience Card 3 -->
+                <div class="experience-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="card-date">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span data-i18n="experience.exp3.date">Mar 2024 - May 2024</span>
+                        </div>
+                    </div>
+                    <h3 class="card-title" data-i18n="experience.exp3.title">Project Coordinator Assistant</h3>
+                    <p class="card-company" data-i18n="experience.exp3.company">Management Solutions Ltd.</p>
+                    <div class="card-divider"></div>
+                    <ul class="card-description">
+                        <li data-i18n="experience.exp3.desc1">Assisted in coordinating multiple client projects and
+                            managing timelines</li>
+                        <li data-i18n="experience.exp3.desc2">Facilitated communication between technical and business
+                            teams</li>
+                        <li data-i18n="experience.exp3.desc3">Contributed to process improvement initiatives and
+                            documentation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="nav.about">About - Bilal Nainia Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" class="active" data-i18n="nav.about">About</a></li>
+            <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+            <li><a href="exper.html" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="project.html" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.title">About Me</h2>
+
+            <div class="about-content">
+                <!-- Left Side - Image -->
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+
+                <!-- Right Side - Text -->
+                <div class="about-text">
+                    <p data-i18n="about.bio">
+                        Hello! I'm <span class="highlight">Bilal Nainia</span>, a passionate and dedicated individual
+                        pursuing
+                        dual paths in technology and business. As a Full Stack Web Development student, I am honing my
+                        skills in
+                        creating dynamic, responsive, and user-friendly web applications. My technical journey
+                        encompasses modern
+                        technologies and frameworks that shape the digital landscape of today and tomorrow.
+                        <br><br>
+                        Simultaneously, I am pursuing Management Sciences, which provides me with a unique perspective
+                        that bridges
+                        the gap between technical innovation and strategic business thinking. This dual expertise allows
+                        me to not
+                        only build robust digital solutions but also understand the business context and user needs that
+                        drive
+                        successful projects.
+                        <br><br>
+                        My approach to development is characterized by attention to detail, a commitment to best
+                        practices, and a
+                        continuous drive for learning and improvement. I believe in creating solutions that are not just
+                        functional,
+                        but elegant, efficient, and impactful. Whether it's crafting a seamless user interface or
+                        architecting a
+                        complex backend system, I bring dedication and precision to every project I undertake.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="skills-section">
+                <div class="skills-column">
+                    <h3 class="skills-title" data-i18n="about.hardSkills">Hard Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-node"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-wind"></i>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>Databases</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-column">
+                    <h3 class="skills-title" data-i18n="about.softSkills">Soft Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fas fa-clock"></i>
+                            <span data-i18n="skills.disciplined">Disciplined</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-briefcase"></i>
+                            <span data-i18n="skills.hardworking">Hardworking</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-star"></i>
+                            <span data-i18n="skills.perfectionist">Perfectionist</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-users"></i>
+                            <span data-i18n="skills.teamwork">Team Player</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <span data-i18n="skills.creative">Creative</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-comments"></i>
+                            <span data-i18n="skills.communicative">Communicative</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <span data-i18n="skills.problemSolver">Problem Solver</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-rocket"></i>
+                            <span data-i18n="skills.motivated">Self-Motivated</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

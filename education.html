@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="nav.education">Education - Bilal Nainia Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="education.html" class="active" data-i18n="nav.education">Education</a></li>
+            <li><a href="exper.html" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="project.html" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Education Section -->
+    <section class="education-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="education.title">Education</h2>
+
+            <div class="education-grid">
+                <!-- Education Card 1 -->
+                <div class="education-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="card-title" data-i18n="education.bac.title">Baccalaureate in Physical Sciences</h3>
+                    <p class="card-subtitle" data-i18n="education.bac.option">(French Option)</p>
+                    <div class="card-divider"></div>
+                    <p class="card-year">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span data-i18n="education.bac.year">2024-2025</span>
+                    </p>
+                </div>
+
+                <!-- Education Card 2 -->
+                <div class="education-card">
+                    <div class="card-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 class="card-title" data-i18n="education.university.name">Hassan II University Ain Chock
+                        Casablanca</h3>
+                    <p class="card-subtitle">
+                        <span data-i18n="education.university.major">Major: Management Sciences</span>
+                    </p>
+                    <div class="card-divider"></div>
+                    <p class="card-year">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span data-i18n="education.university.year">1st Year</span>
+                    </p>
+                </div>
+
+                <!-- Education Card 3 -->
+                <div class="education-card">
+                    <div class="card-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="card-title" data-i18n="education.training.institution">Nouacer Wings Tech</h3>
+                    <p class="card-subtitle">
+                        <span data-i18n="education.training.program">Training: Full Stack Development</span>
+                    </p>
+                    <div class="card-divider"></div>
+                    <p class="card-year">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span data-i18n="education.training.date">11/2026 - 05/2026</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
